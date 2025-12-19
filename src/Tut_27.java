@@ -1,6 +1,6 @@
 public class Tut_27 {
     public static void main(String[] args) {
-        int n=4;
+        int n=10;
         char ch = 'A';
         for (int i = 1; i<=n;i++){
             for ( int j=1;j<=i;j++){

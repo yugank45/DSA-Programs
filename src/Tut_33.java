@@ -12,6 +12,7 @@ public class Tut_33 {
     }
 
     public static void main(String[] args) {
+
         System.out.println(factorial(10));
     }
 }

@@ -1,8 +1,3 @@
-
-
-
-
-
 import java.sql.SQLOutput;
 import java.util.*;
 public class Tut_1 {
